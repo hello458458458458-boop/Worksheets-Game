@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Worksheet soft drop shadow -->
+    <path
+        android:fillColor="#330F172A"
+        android:pathData="M34,29 L67,29 L78,40 L78,81 C78,83.2 76.2,85 74,85 L34,85 C31.8,85 30,83.2 30,81 L30,33 C30,30.8 31.8,29 34,29 Z" />
+    <!-- Crisp white worksheet page -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,26 L65,26 L76,37 L76,78 C76,80.2 74.2,82 72,82 L32,82 C29.8,82 28,80.2 28,78 L28,30 C28,27.8 29.8,26 32,26 Z" />
+    <!-- Folded corner -->
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M65,26 L65,37 L76,37 Z" />
+    <!-- Worksheet header lines -->
+    <path
+        android:fillColor="#CBD5E1"
+        android:pathData="M34,34 L58,34 L58,37 L34,37 Z" />
+    <!-- Golden Star -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M42,43 L44.4,47.8 L49.7,48.6 L45.8,52.3 L46.7,57.6 L42,55.1 L37.3,57.6 L38.2,52.3 L34.3,48.6 L39.6,47.8 Z" />
+    <!-- Mint Green Triangle -->
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M58,44 L65,57 L51,57 Z" />
+    <!-- Coral Circle -->
+    <path
+        android:fillColor="#F43F5E"
+        android:pathData="M42,68 m-6,0 a6,6 0,1 1,12 0 a6,6 0,1 1,-12 0" />
+    <!-- Purple Square -->
+    <path
+        android:fillColor="#8B5CF6"
+        android:pathData="M53,62 L63,62 L63,72 L53,72 Z" />
+    <!-- Pencil body (diagonal) -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M67,72 L79,50 L85,53.5 L73,75.5 Z" />
+    <!-- Pencil eraser -->
+    <path
+        android:fillColor="#FB7185"
+        android:pathData="M79,50 L81.5,45.5 L87.5,49 L85,53.5 Z" />
+    <!-- Pencil wood tip -->
+    <path
+        android:fillColor="#FEF3C7"
+        android:pathData="M67,72 L73,75.5 L66,80 Z" />
+    <!-- Pencil graphite tip -->
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M66.5,77.5 L68.5,78.6 L66,80 Z" />
+</vector>
